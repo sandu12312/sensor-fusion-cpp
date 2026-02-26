@@ -1,0 +1,9 @@
+build/
+output/
+data/*.csv
+__pycache__/
+*.pyc
+*.o
+*.a
+*.exe
+*.out
