@@ -2,6 +2,7 @@
 #include "DataAssociation.h"
 #include "FusionEngine.h"
 #include <iostream>
+#include <algorithm>
 #include <cmath>
 #include <random>
 #include <vector>
